@@ -22,6 +22,7 @@ These instructions apply to **Sculk Sight v0.2.0+26.2** on **Minecraft 26.2**. D
 5. Launch the client. To check that the mod initialized, open the instance's `logs/latest.log` and look for `Sculk Sight client initialised.` (Fabric) or `Sculk Sight (NeoForge) client initialised.` (NeoForge).
 
 If the game fails to launch, see [Troubleshooting](Troubleshooting).
+Once it starts, see [Controls](Controls) to track your first detector.
 
 ## Compatibility and older releases
 
