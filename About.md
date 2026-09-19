@@ -14,3 +14,9 @@ Sculk Sight is in development. The current [v0.4.0 release](https://github.com/s
 - [GPL-3.0-or-later licence](https://github.com/scr0ols/Sculk-Sight/blob/v0.4.0/LICENSE)
 
 If the game does not launch after installation, see [Troubleshooting](Troubleshooting).
+
+## Learn more
+
+- [How it works](How-it-works) explains the detection shell and the separate detection indicator.
+- [Event-aware previews](Event-aware-previews) explains what the `/sculksight find` preview counts mean.
+- [Accuracy and limitations](Accuracy-and-limitations) describes the model's trust boundaries.
