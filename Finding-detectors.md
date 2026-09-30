@@ -1,5 +1,3 @@
-# Finding detectors
-
 `/sculksight find` selects nearby sculk detectors without requiring you to aim at each one. It is a client-side command: it is entered in chat, but it does not send the command to the server.
 
 ## Command syntax
@@ -13,7 +11,7 @@ All three arguments are required for a find.
 | Argument | Values | Meaning |
 | --- | --- | --- |
 | `type` | `all`, `sensor`, `calibrated`, `shrieker` (completions offer `off` first — see below) | Which detector blocks to select. |
-| `radius` | `1`–`512` | Search radius in blocks. |
+| `radius` | `1`-`512` | Search radius in blocks. |
 | `mode` | `static`, `live` | Whether to save the selection or follow the player. |
 
 Examples:
