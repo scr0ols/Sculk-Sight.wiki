@@ -1,10 +1,10 @@
 # Troubleshooting installation and launch
 
-This page covers installation and launch issues with v0.4.0. Check the [installation requirements](Installation) before following the steps below.
+This page covers installation and launch issues with v1.0.0. Check the [installation requirements](Installation) before following the steps below.
 
 ## Minecraft reports an incompatible version
 
-Check that the instance uses **Minecraft 26.2** and **Java 25**. Confirm that the Sculk Sight jar has version `0.4.0+26.2` and matches the instance's loader. The `+26.2` suffix does not indicate support for other Minecraft versions.
+Check that the instance uses **Minecraft 26.2** and **Java 25**. Confirm that the Sculk Sight jar has version `1.0.0+26.2` and matches the instance's loader. The `+26.2` suffix does not indicate support for other Minecraft versions.
 
 ## A dependency or loader is missing
 
@@ -12,7 +12,7 @@ For Fabric, check that the instance has Fabric Loader **0.19.3 or newer** and Fa
 
 ## The wrong Sculk Sight jar is installed
 
-The Fabric jar is named `fabric-sculksight-0.4.0+26.2.jar`; the NeoForge jar is `neoforge-sculksight-0.4.0+26.2.jar`. Check the instance's `mods` directory and keep only the jar that matches its loader. An older Sculk Sight jar may also cause a version conflict.
+The Fabric jar is named `fabric-sculksight-1.0.0+26.2.jar`; the NeoForge jar is `neoforge-sculksight-1.0.0+26.2.jar`. Check the instance's `mods` directory and keep only the jar that matches its loader. An older Sculk Sight jar may also cause a version conflict.
 
 ## The jar was installed on a server
 
@@ -52,4 +52,8 @@ Unknown means the client could not safely use the calibrated sensor's current tu
 
 ## A live find keeps changing
 
-That is the purpose of `live`: it follows the player's position and is session-only. Use **Shown** to hide one selected shell, run another find to replace the query, or choose **Pin all** to turn the current selection into persistent tracked sensors. See [Finding detectors](Finding-detectors).
+Run `/sculksight find off` to cancel it. That is also the purpose of `live` itself: it follows the player's position and is session-only. Use **Shown** to hide one selected shell, run another find to replace the query, or choose **Pin all** to turn the current selection into persistent tracked sensors. See [Finding detectors](Finding-detectors).
+
+## The mod's text is in English while my game is in another language
+
+That locale may not cover every string yet; Sculk Sight falls back to English for any key a translation has not filled in. Reports of missing or incorrect translations are welcome at the [issue tracker](https://github.com/scr0ols/Sculk-Sight/issues).

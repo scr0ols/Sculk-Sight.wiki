@@ -8,7 +8,8 @@ Sculk Sight stores persistent settings in `config/sculksight.json`, under the ac
 | --- | --- | --- |
 | `shellOpacityPercent` | integer, 0–100 | Shell opacity. The default is 25. |
 | `renderPolicy` | `"union"` or `"per_sensor"` | Whether selected shells are merged or rendered separately. The default is `"union"`. |
-| `trackedSensors` | array of objects | Persistent tracked rows. Each object contains integer `x`, `y`, `z`, string `name`, and boolean `enabled`. |
+| `seeThroughInsideMode` | `"full"`, `"weak"`, or `"off"` | How strongly the see-through pass draws while you are standing inside a shell. The default is `"full"`. |
+| `trackedSensors` | array of objects | Persistent tracked rows. Each object contains integer `x`, `y`, `z`, string `name`, boolean `enabled`, and boolean `delayOverlayEnabled` (whether this sensor's travel-delay labels appear when the delay overlay is on). |
 | `radiusAuditCap` | integer, 1–256 | Maximum number of detectors selected by a find; the default is 32. |
 
 Example shape:
@@ -17,6 +18,7 @@ Example shape:
 {
   "shellOpacityPercent": 25,
   "renderPolicy": "union",
+  "seeThroughInsideMode": "full",
   "radiusAuditCap": 32,
   "trackedSensors": [
     {
@@ -24,7 +26,8 @@ Example shape:
       "y": 64,
       "z": -8,
       "name": "Entrance sensor",
-      "enabled": true
+      "enabled": true,
+      "delayOverlayEnabled": false
     }
   ]
 }

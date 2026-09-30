@@ -26,11 +26,13 @@ With **Union** mode, selected sensors are combined into one merged shape. With *
 
 ## Travel-delay labels
 
-Press **H** to show travel-delay labels over the active shell. The labels describe the modeled travel time between a source block and the detector, in ticks; they are not redstone signal strength and do not prove that an event occurred. The overlay is shown for only the first enabled tracked detector.
+Press **H** to show travel-delay labels over the active shell. The labels describe the modeled travel time between a source block and the detector, in ticks; they are not redstone signal strength and do not prove that an event occurred. The overlay is shown for every tracked detector whose own delay-overlay toggle (in its Options screen) is on.
 
 ## Shell rendering and the J indicator
 
 The shell answers “where could a vibration reach this detector under the model?” It draws geometry and can be toggled globally with **G** or per tracked row in [Settings](Settings).
+
+The shell is drawn with two passes: a depth-tested pass for the parts of the shell you have line of sight to, and a see-through pass for the rest, so the shape reads through terrain. From inside a shell, the see-through pass's far wall would otherwise paint over nearly everything visible and wash out the room, so it fades out as the camera gets close to a block and ramps back to full within a few blocks. That fade is unconditional and has no setting of its own; [Settings](Settings) covers **Inside view**, the separate control for how strongly the see-through pass draws overall while you are inside a shell.
 
 The **J** detection indicator answers a different question: whether the player’s current position changes between detected and not detected for any indexed, loaded sensor. It does not draw a shell and does not identify one particular sensor. Both features are client-side and depend on the world data available to the client.
 

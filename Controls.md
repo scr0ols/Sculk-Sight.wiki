@@ -8,7 +8,7 @@ This page is a quick reference. See [How it works](How-it-works) for the shell m
 | --- | --- |
 | **K** | Track the detector you are aiming at. |
 | **G** | Toggle rendering for all tracked detectors. |
-| **H** | Toggle travel-delay labels for the first enabled tracked detector. |
+| **H** | Toggle travel-delay labels for every tracked detector whose own delay-overlay toggle (in its Options screen) is on. |
 | **J** | Toggle the detection indicator, which reports changes to your detected/not-detected state in chat. |
 | **B** | Open the settings screen. |
 

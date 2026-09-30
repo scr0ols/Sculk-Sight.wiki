@@ -6,24 +6,27 @@ Open the Sculk Sight settings screen with **B** during gameplay. The key is rebi
 
 | Control | What it does | Persistent? |
 | --- | --- | --- |
-| Shell opacity | Changes how solid the shell looks. The see-through pass follows the same slider. | Yes |
+| Shell opacity | Changes how solid the shell looks. The see-through pass follows the same slider, at a fixed proportion so one slider moves both. | Yes |
 | Mode: Union | Combines selected shells into one merged shape. | Yes |
 | Mode: Split | Draws one coloured shell per selected detector. | Yes |
+| Inside view | Full, Weak, or Off — how strongly the see-through pass draws while you are standing inside a shell. Full keeps the normal look, Weak dims it so surrounding blocks stay readable, and Off skips it. Default Full. | Yes |
 | Global render | Turns all shell rendering on or off without changing tracked rows. Same as **G**. | No; session-only |
 | Delay overlay | Shows or hides travel-delay labels. Same as **H**. | No; session-only |
 | Detection indicator | Reports detected/not-detected transitions in chat. Same as **J**. | No; session-only |
 
 ## Tracked sensor rows
 
-Each tracked row identifies a detector by name and coordinates. **Rename** changes its display name, **Enabled** controls whether its shell is rendered, and **Remove** deletes it from the tracked list. Changes apply immediately.
+Each tracked row identifies a detector by name and coordinates, and carries two controls: **Options** and **Remove**. **Options** opens a sub-screen with the detector's name (**Rename**), its **Enabled** toggle, and its own delay-overlay toggle, which controls whether that sensor's travel-delay labels appear when the delay overlay (**H**) is on. **Remove** deletes the row from the tracked list immediately.
 
 Tracked detectors are persistent and are saved with the other configuration values. A detector tracked with **K** and a detector added by a `static` find use the same list.
+
+Once more than one sensor is tracked, a **Remove all** button appears next to the Tracked sensors heading. It clears the whole persisted list immediately, with no confirmation, and does not affect a live find in progress or anything already pinned from one.
 
 ## Live-find rows
 
 When a `live` find is active, the screen lists the current selection below the tracked rows. **Shown** hides or reveals one selected shell for the current query. **Pin all** moves the current selection into the persistent tracked list and ends the live find.
 
-Live-find selection and its **Shown** choices are session-only. They are not written to the configuration file. Running another find or leaving the world clears the live query.
+Live-find selection and its **Shown** choices are session-only. They are not written to the configuration file. Running another find, running `/sculksight find off`, or leaving the world clears the live query.
 
 ## Persisted and temporary state
 
@@ -33,7 +36,9 @@ The persistent file is `config/sculksight.json` inside the loader's config direc
 | --- | --- |
 | Shell opacity | Yes |
 | Union/Split mode | Yes |
-| Tracked detector names, positions, and enabled flags | Yes |
+| Inside view | Yes |
+| Tracked detector names, positions, enabled flags, and per-sensor delay-overlay flags | Yes |
+| Find radius cap (`radiusAuditCap`) | Yes |
 | Global render toggle | No |
 | Delay overlay toggle | No |
 | Detection indicator toggle | No |
