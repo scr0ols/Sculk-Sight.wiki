@@ -10,7 +10,7 @@ All three arguments are required for a find.
 
 | Argument | Values | Meaning |
 | --- | --- | --- |
-| `type` | `all`, `sensor`, `calibrated`, `shrieker` (completions offer `off` first — see below) | Which detector blocks to select. |
+| `type` | `all`, `sensor`, `calibrated`, `shrieker` (completions offer `off` first - see below) | Which detector blocks to select. |
 | `radius` | `1`-`512` | Search radius in blocks. |
 | `mode` | `static`, `live` | Whether to save the selection or follow the player. |
 
@@ -30,7 +30,7 @@ Examples:
 /sculksight find off
 ```
 
-`off` is its own form of the command, not a value of `type`, `radius`, or `mode` — a radius and a mode are irrelevant to cancelling, so nothing follows `off`. It stops a running `live` query and clears its audit shells and settings-screen rows. Running it with no live find in progress is harmless; it reports that nothing was running rather than erroring.
+`off` is its own form of the command, not a value of `type`, `radius`, or `mode` - a radius and a mode are irrelevant to cancelling, so nothing follows `off`. It stops a running `live` query and clears its audit shells and settings-screen rows. Running it with no live find in progress is harmless; it reports that nothing was running rather than erroring.
 
 Typing a `type` with nothing after it, when that type is not `off`, prints a hint instead of doing nothing silently:
 
